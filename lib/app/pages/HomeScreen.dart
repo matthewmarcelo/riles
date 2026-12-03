@@ -1,5 +1,8 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../components/Weather.dart';
+import '../components/NearestStation.dart';
+
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
   @override
@@ -24,6 +27,8 @@ class HomeScreen extends StatelessWidget {
             mainAxisSize: MainAxisSize.min,
             spacing: 8.0,
             children: [
+              Weather(),
+              NearestStation(),
               Text(
                 'HOME SCREEN',
                 textAlign: TextAlign.center,

@@ -1,6 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
-import './HomeScreen.dart';
+import './pages/HomeScreen.dart';
 
 class MainApp extends StatelessWidget {
   const MainApp({super.key});
