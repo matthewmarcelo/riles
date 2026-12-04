@@ -1,6 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
-import './pages/HomeScreen.dart';
+import './pages/HomeFrame.dart';
 
 class MainApp extends StatelessWidget {
   const MainApp({super.key});
@@ -50,15 +50,32 @@ class LoadingScreen extends StatelessWidget {
                   style: TextStyle(fontSize: 24, fontWeight: FontWeight.w700),
                 ),
                 Text(
-                  'The Metro Manila Subway is being dug underground right now below you. Good luck!',
+                  'MRT-3 and LRT-2 has 50% discounted rates for all passengers right now!',
                   textAlign: TextAlign.center,
                   style: TextStyle(fontSize: 16),
                 ),
+                SizedBox(height: 20),
+                Text(
+                  'RILES PROTO\nPROOF OF CONCEPT\nbuild v2026.1204.1516',
+                  textAlign: TextAlign.center,
+                  style: TextStyle(fontSize: 16),
+                ),
+                Text(
+                  'Project by Matthew Lawrence Marcelo',
+                  textAlign: TextAlign.center,
+                  style: TextStyle(fontSize: 16),
+                ),
+                SizedBox(height: 20),
+                // Text(
+                //   'The Metro Manila Subway is being dug underground right now below you. Good luck!',
+                //   textAlign: TextAlign.center,
+                //   style: TextStyle(fontSize: 16),
+                // ),
                 FilledButton.icon(
                   onPressed: () => Navigator.push(
                     context,
                     MaterialPageRoute<void>(
-                      builder: (context) => const HomeScreen(),
+                      builder: (context) => const HomeFrame(),
                     ),
                   ),
                   label: const Text('ENTER PROTOTYPE'),

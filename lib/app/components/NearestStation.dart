@@ -46,46 +46,46 @@ class _NearestStationState extends State<NearestStation> {
               return CircularProgressIndicator();
             },
           ),
-          FilledButton.icon(
-            onPressed: () {
-              createNearest().then((value) {
-                setState(() {
-                  futureAlbum = fetchAlbum();
-                });
-              });
-            },
-            label: const Text('CREATE ENTRY'),
-          ),
-          FilledButton.icon(
-            onPressed: () {
-              createAlbum("GMA-Kamuning").then((value) {
-                setState(() {
-                  futureAlbum = fetchAlbum();
-                });
-              });
-            },
-            label: const Text('UPDATE DB GMA-Kamuning'),
-          ),
-          FilledButton.icon(
-            onPressed: () {
-              createAlbum("Quezon Avenue").then((value) {
-                setState(() {
-                  futureAlbum = fetchAlbum();
-                });
-              });
-            },
-            label: const Text('UPDATE DB Quezon Avenue'),
-          ),
-          FilledButton.icon(
-            onPressed: () {
-              deleteNearest().then((value) {
-                setState(() {
-                  futureAlbum = fetchAlbum();
-                });
-              });
-            },
-            label: const Text('DELETE ENTRY'),
-          ),
+          // FilledButton.icon(
+          //   onPressed: () {
+          //     createNearest().then((value) {
+          //       setState(() {
+          //         futureAlbum = fetchAlbum();
+          //       });
+          //     });
+          //   },
+          //   label: const Text('CREATE ENTRY'),
+          // ),
+          // FilledButton.icon(
+          //   onPressed: () {
+          //     createAlbum("GMA-Kamuning").then((value) {
+          //       setState(() {
+          //         futureAlbum = fetchAlbum();
+          //       });
+          //     });
+          //   },
+          //   label: const Text('UPDATE DB GMA-Kamuning'),
+          // ),
+          // FilledButton.icon(
+          //   onPressed: () {
+          //     createAlbum("Quezon Avenue").then((value) {
+          //       setState(() {
+          //         futureAlbum = fetchAlbum();
+          //       });
+          //     });
+          //   },
+          //   label: const Text('UPDATE DB Quezon Avenue'),
+          // ),
+          // FilledButton.icon(
+          //   onPressed: () {
+          //     deleteNearest().then((value) {
+          //       setState(() {
+          //         futureAlbum = fetchAlbum();
+          //       });
+          //     });
+          //   },
+          //   label: const Text('DELETE ENTRY'),
+          // ),
         ],
       ),
     ),
